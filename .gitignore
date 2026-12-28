@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Virtual environment
+.venv/
+
+# Datasets and model files: scripts download them again when needed
+/data/
+/models/
+*.safetensors
+*.gguf
+*.onnx
+
+# Files that Python creates
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Editor settings
+.vscode/

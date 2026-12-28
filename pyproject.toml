@@ -1,0 +1,27 @@
+# Project settings. `pip install -e ".[dev]"` reads this file.
+
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-passage-order"
+version = "0.1.0"
+description = "Does a cache-friendly passage order hurt small language models in RAG?"
+readme = "README.md"
+requires-python = ">=3.13"
+# Empty for now. Later parts add libraries here, each with an exact version,
+# so the laptop and the GPU pod run the same code.
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",  # runs the tests
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest]
+minversion = "9.0"
+testpaths = ["tests"]
